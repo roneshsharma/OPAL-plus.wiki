@@ -2,4 +2,4 @@ Use HHblits web-server to extract multiple sequence alignment (MSA) file (a3m fo
 
 -Upload query protein sequence to [HHblits web-server](https://toolkit.tuebingen.mpg.de/#/tools/hhblits), options: Max. number of iterations:1, other parameters: default
 
--Once Server processes the task, from the Query Template MSA tab, download full A3M file. This is the MSA file, rename this file as hmmprofile.a3m
+-Once server processes the task, from the Query Template MSA tab, download full A3M file. This is the MSA file, rename this file as hmmprofile.a3m
