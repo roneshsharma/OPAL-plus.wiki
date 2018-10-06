@@ -4,8 +4,8 @@ Use [SPIDER2 server](http://sparks-lab.org/server/SPIDER2/) to get the SPIDER2 o
 
 - When the job is processed, download the required files . Rename the files as follows:
 
-hsa file to input.hsa2 
+  hsa file to input.hsa2 
 
-hsb file to input.hsb2 
+  hsb file to input.hsb2 
 
-spd3 file to input.spd3 
+  spd3 file to input.spd3 
