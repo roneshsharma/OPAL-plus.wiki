@@ -1,4 +1,4 @@
-Sharma, R., Sharma, A., Raicar, G., Tsunoda, T., and Patil, A.,  OPAL+: Improved MoRF prediction in intrinsically disordered protein sequences, 2018.
+Sharma, R., Sharma, A., Raicar, G., Tsunoda, T., and Patil, A.,  OPAL+: Length-specific  MoRF prediction in intrinsically disordered protein sequences, 2018.
 
 Sharma, R., Raicar, G., Tsunoda, T., Patil, A., and Sharma, A., [OPAL: prediction of MoRF regions in intrinsically disordered protein sequence](https://academic.oup.com/bioinformatics/article-abstract/34/11/1850/4816796?redirectedFrom=fulltext), Bioinformatics, vol. 34, no. 11, pp. 1850-1858, 2018. [Webserver](http://www.alok-ai-lab.com/tools/opal/).
 
