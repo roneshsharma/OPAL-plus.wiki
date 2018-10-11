@@ -1,6 +1,6 @@
 #**OPAL+ predictor**
 
-OPAL+: Improved MoRF prediction compared to [OPAL predictor](https://github.com/roneshsharma/OPAL/wiki).
+OPAL+: Length-specific MoRF prediction compared to [OPAL predictor](https://github.com/roneshsharma/OPAL/wiki).
 
 [OPAL+ Web-server to be released soon](http://www.alok-ai-lab.com/tools.php)
 
